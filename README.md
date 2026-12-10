@@ -1,6 +1,6 @@
 # @docsy/site-tools
 
-Scripts that a Hugo site's npm scripts call.
+**[Experimental][]** scripts that a Hugo site's npm scripts call.
 
 The package is not on npm yet. Until it is, reference a commit of this repo, for
 example in `devDependencies`, where _`FULL_SHA`_ is the commit's full SHA:
@@ -30,4 +30,7 @@ For example:
 For where the runner looks for Hugo, and what the get fetches and where it keeps
 it, see [Pinned Hugo][] in the Docsy repo, where these scripts come from.
 
+<!-- prettier-ignore-start -->
+[experimental]: https://www.docsy.dev/project/about/changelog/#experimental
 [Pinned Hugo]: https://github.com/docsy/docsy/blob/main/docsy.dev/content/en/project/build/hugo.md
+<!-- prettier-ignore-end -->
